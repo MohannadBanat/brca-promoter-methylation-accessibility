@@ -2,7 +2,7 @@
 
 Code, plan and results for:
 
-> Abu Owida, H.; Alsarhan, A.; Banat, M.; Al-Fraihat, D.; Algarni, A. Promoter DNA Methylation Adds Little to Promoter Chromatin Accessibility in Explaining Gene Expression Differences Between Tumors: A Pre-Specified Test in Nine Cancer Types. Submitted to *Cancers* (2026).
+> Abu Owida, H.; Alsarhan, A.; Banat, M.; Al-Fraihat, D.; Algarni, A. Promoter DNA methylation adds little to promoter chromatin accessibility in explaining gene expression differences between tumors: a pre-specified test in nine cancer types. Manuscript in submission to *Epigenetics & Chromatin* (2026).
 
 **Study type:** secondary, observational analysis of public TCGA data. The breast analysis in the repository root is the discovery cohort; the nine other cancer types with at least 15 primary tumors with ATAC-seq, HM450 methylation and RNA-seq are the test.
 
@@ -55,4 +55,4 @@ python3 -I pancan/scripts/P06_figures.py pancan/results pancan/figures <breast p
 
 ## Manuscript build
 
-`paper/` holds the code that turns the results into the submitted files: `build_source.py` fills the tables from `results/`, numbers the citations and checks every number quoted in the text against the result files; `build_supplementary.py` writes Supplementary Tables S1–S6; `build_cancers_docx.py` builds the Word manuscript in the journal template; `manuscript_keyed.md` is the text with citation keys.
+`paper/` holds the code that turns the results into the submitted files: `build_source.py` fills the tables from `results/`, numbers the citations and checks every number quoted in the text against the result files; `build_supplementary.py` writes Supplementary Tables S1–S6; `build_cancers_docx.py` builds the Word manuscript in the journal template; `manuscript_keyed.md` is the text with citation keys. `epigenetics_chromatin/` derives the *Epigenetics & Chromatin* (BMC) version from the same text and results: `make_ec_keyed.py` applies the format changes, `build_source_ec.py` fills the tables, numbers the references in Vancouver style (`refs_ec.py`) and re-runs every number check, and `build_ec_docx.py` writes the double-spaced, line-numbered Word file.

@@ -12,7 +12,7 @@ nl = json.load(open(f'{R}/posthoc_single_predictor_null.json'))['per_type']
 rc = json.load(open(f'{R}/posthoc_review_corrections.json'))
 T9 = p['meta_types_included']; pt = p['per_type']
 TITLE = ('Promoter DNA Methylation Adds Little to Promoter Chromatin Accessibility in Explaining Gene Expression Differences '
-         'Between Tumors: A Pre-Specified Analysis of Ten Cancer Types')
+         'Between Tumors: A Pre-Specified Test in Nine Cancer Types')
 AUTH = 'Hamza Abu Owida, Ayoub Alsarhan, Mohannad Banat, Dimah Al-Fraihat and Abdulmohsen Algarni'
 F = 'Arial'; fT = Font(name=F, size=12, bold=True); fB = Font(name=F, size=10, bold=True); f = Font(name=F, size=10); fN = Font(name=F, size=9, italic=True)
 thin = Side(style='thin', color='000000'); wrap = Alignment(wrap_text=True, vertical='top')
