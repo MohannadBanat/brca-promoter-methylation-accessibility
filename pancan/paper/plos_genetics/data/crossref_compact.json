@@ -1,0 +1,1613 @@
+{
+"10.1186/1471-2288-14-25": {
+"author": [
+{
+"family": "IntHout",
+"given": "Joanna",
+"name": ""
+},
+{
+"family": "Ioannidis",
+"given": "John PA",
+"name": ""
+},
+{
+"family": "Borm",
+"given": "George F",
+"name": ""
+}
+],
+"title": "The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method",
+"container": "BMC Medical Research Methodology",
+"short": [
+"BMC Med Res Methodol"
+],
+"volume": "14",
+"issue": "1",
+"page": "",
+"article": "25",
+"year": 2014,
+"update": [],
+"relation": []
+},
+"10.3390/ijms22042212": {
+"author": [
+{
+"family": "Sobocińska",
+"given": "Joanna",
+"name": ""
+},
+{
+"family": "Molenda",
+"given": "Sara",
+"name": ""
+},
+{
+"family": "Machnik",
+"given": "Marta",
+"name": ""
+},
+{
+"family": "Oleksiewicz",
+"given": "Urszula",
+"name": ""
+}
+],
+"title": "KRAB-ZFP Transcriptional Regulators Acting as Oncogenes and Tumor Suppressors: An Overview",
+"container": "International Journal of Molecular Sciences",
+"short": [
+"IJMS"
+],
+"volume": "22",
+"issue": "4",
+"page": "2212",
+"article": "",
+"year": 2021,
+"update": [],
+"relation": []
+},
+"10.1093/nar/gkt077": {
+"author": [
+{
+"family": "Pandiyan",
+"given": "Kurinji",
+"name": ""
+},
+{
+"family": "You",
+"given": "Jueng Soo",
+"name": ""
+},
+{
+"family": "Yang",
+"given": "Xiaojing",
+"name": ""
+},
+{
+"family": "Dai",
+"given": "Chao",
+"name": ""
+},
+{
+"family": "Zhou",
+"given": "Xianghong J.",
+"name": ""
+},
+{
+"family": "Baylin",
+"given": "Stephen B.",
+"name": ""
+},
+{
+"family": "Jones",
+"given": "Peter A.",
+"name": ""
+},
+{
+"family": "Liang",
+"given": "Gangning",
+"name": ""
+}
+],
+"title": "Functional DNA demethylation is accompanied by chromatin accessibility",
+"container": "Nucleic Acids Research",
+"short": [],
+"volume": "41",
+"issue": "7",
+"page": "3973-3985",
+"article": "",
+"year": 2013,
+"update": [],
+"relation": []
+},
+"10.1038/s41576-018-0089-8": {
+"author": [
+{
+"family": "Klemm",
+"given": "Sandy L.",
+"name": ""
+},
+{
+"family": "Shipony",
+"given": "Zohar",
+"name": ""
+},
+{
+"family": "Greenleaf",
+"given": "William J.",
+"name": ""
+}
+],
+"title": "Chromatin accessibility and the regulatory epigenome",
+"container": "Nature Reviews Genetics",
+"short": [
+"Nat Rev Genet"
+],
+"volume": "20",
+"issue": "4",
+"page": "207-220",
+"article": "",
+"year": 2019,
+"update": [],
+"relation": []
+},
+"10.1016/j.molcel.2019.12.019": {
+"author": [
+{
+"family": "Chen",
+"given": "Siming",
+"name": ""
+},
+{
+"family": "Jiao",
+"given": "Lianying",
+"name": ""
+},
+{
+"family": "Liu",
+"given": "Xiuli",
+"name": ""
+},
+{
+"family": "Yang",
+"given": "Xin",
+"name": ""
+},
+{
+"family": "Liu",
+"given": "Xin",
+"name": ""
+}
+],
+"title": "A Dimeric Structural Scaffold for PRC2-PCL Targeting to CpG Island Chromatin",
+"container": "Molecular Cell",
+"short": [
+"Molecular Cell"
+],
+"volume": "77",
+"issue": "6",
+"page": "1265-1278.e7",
+"article": "",
+"year": 2020,
+"update": [],
+"relation": []
+},
+"10.1038/s41467-025-63745-z": {
+"author": [
+{
+"family": "Noberini",
+"given": "Roberta",
+"name": ""
+},
+{
+"family": "Robusti",
+"given": "Giulia",
+"name": ""
+},
+{
+"family": "Vai",
+"given": "Alessandro",
+"name": ""
+},
+{
+"family": "Savoia",
+"given": "Evelyn Oliva",
+"name": ""
+},
+{
+"family": "Jodice",
+"given": "Maria Giovanna",
+"name": ""
+},
+{
+"family": "Bertalot",
+"given": "Giovanni",
+"name": ""
+},
+{
+"family": "Çat",
+"given": "Betül",
+"name": ""
+},
+{
+"family": "Pallavicini",
+"given": "Isabella",
+"name": ""
+},
+{
+"family": "Bonizzi",
+"given": "Giuseppina",
+"name": ""
+},
+{
+"family": "Capra",
+"given": "Maria",
+"name": ""
+},
+{
+"family": "Sangalli",
+"given": "Claudia Anna",
+"name": ""
+},
+{
+"family": "Zambelli",
+"given": "Federico",
+"name": ""
+},
+{
+"family": "Fusco",
+"given": "Nicola",
+"name": ""
+},
+{
+"family": "Pece",
+"given": "Salvatore",
+"name": ""
+},
+{
+"family": "Pavesi",
+"given": "Giulio",
+"name": ""
+},
+{
+"family": "Minucci",
+"given": "Saverio",
+"name": ""
+},
+{
+"family": "Bonaldi",
+"given": "Tiziana",
+"name": ""
+}
+],
+"title": "A histone-centric multi-omics study shows that increased H3K4 methylation sustains triple-negative breast cancer phenotypes",
+"container": "Nature Communications",
+"short": [
+"Nat Commun"
+],
+"volume": "16",
+"issue": "1",
+"page": "",
+"article": "8716",
+"year": 2025,
+"update": [],
+"relation": []
+},
+"10.3390/ijms26157199": {
+"author": [
+{
+"family": "Zhang",
+"given": "Guian",
+"name": ""
+},
+{
+"family": "Yang",
+"given": "Yixian",
+"name": ""
+},
+{
+"family": "Cui",
+"given": "Dan",
+"name": ""
+},
+{
+"family": "Li",
+"given": "Jia",
+"name": ""
+}
+],
+"title": "DNA Methylation Concurrence, Independent of DNA Methylation Ratios, Is Associated with Chromatin Accessibility and 3D Genome Architecture",
+"container": "International Journal of Molecular Sciences",
+"short": [
+"IJMS"
+],
+"volume": "26",
+"issue": "15",
+"page": "7199",
+"article": "",
+"year": 2025,
+"update": [],
+"relation": []
+},
+"10.1002/sim.1186": {
+"author": [
+{
+"family": "Higgins",
+"given": "Julian P. T.",
+"name": ""
+},
+{
+"family": "Thompson",
+"given": "Simon G.",
+"name": ""
+}
+],
+"title": "Quantifying heterogeneity in a meta‐analysis",
+"container": "Statistics in Medicine",
+"short": [
+"Statistics in Medicine"
+],
+"volume": "21",
+"issue": "11",
+"page": "1539-1558",
+"article": "",
+"year": 2002,
+"update": [],
+"relation": []
+},
+"10.1186/s13059-016-1143-5": {
+"author": [
+{
+"family": "Zheng",
+"given": "Xiaoqi",
+"name": ""
+},
+{
+"family": "Zhang",
+"given": "Naiqian",
+"name": ""
+},
+{
+"family": "Wu",
+"given": "Hua-Jun",
+"name": ""
+},
+{
+"family": "Wu",
+"given": "Hao",
+"name": ""
+}
+],
+"title": "Estimating and accounting for tumor purity in the analysis of DNA methylation data from cancer studies",
+"container": "Genome Biology",
+"short": [
+"Genome Biol"
+],
+"volume": "18",
+"issue": "1",
+"page": "",
+"article": "17",
+"year": 2017,
+"update": [],
+"relation": []
+},
+"10.1016/j.molcel.2020.01.004": {
+"author": [
+{
+"family": "Barnett",
+"given": "Kelly R.",
+"name": ""
+},
+{
+"family": "Decato",
+"given": "Benjamin E.",
+"name": ""
+},
+{
+"family": "Scott",
+"given": "Timothy J.",
+"name": ""
+},
+{
+"family": "Hansen",
+"given": "Tyler J.",
+"name": ""
+},
+{
+"family": "Chen",
+"given": "Bob",
+"name": ""
+},
+{
+"family": "Attalla",
+"given": "Jonathan",
+"name": ""
+},
+{
+"family": "Smith",
+"given": "Andrew D.",
+"name": ""
+},
+{
+"family": "Hodges",
+"given": "Emily",
+"name": ""
+}
+],
+"title": "ATAC-Me Captures Prolonged DNA Methylation of Dynamic Chromatin Accessibility Loci during Cell Fate Transitions",
+"container": "Molecular Cell",
+"short": [
+"Molecular Cell"
+],
+"volume": "77",
+"issue": "6",
+"page": "1350-1364.e6",
+"article": "",
+"year": 2020,
+"update": [],
+"relation": [
+"has-review"
+]
+},
+"10.1016/j.molonc.2011.02.001": {
+"author": [
+{
+"family": "Fratta",
+"given": "Elisabetta",
+"name": ""
+},
+{
+"family": "Coral",
+"given": "Sandra",
+"name": ""
+},
+{
+"family": "Covre",
+"given": "Alessia",
+"name": ""
+},
+{
+"family": "Parisi",
+"given": "Giulia",
+"name": ""
+},
+{
+"family": "Colizzi",
+"given": "Francesca",
+"name": ""
+},
+{
+"family": "Danielli",
+"given": "Riccardo",
+"name": ""
+},
+{
+"family": "Marie Nicolay",
+"given": "Hugues Jean",
+"name": ""
+},
+{
+"family": "Sigalotti",
+"given": "Luca",
+"name": ""
+},
+{
+"family": "Maio",
+"given": "Michele",
+"name": ""
+}
+],
+"title": "The biology of cancer testis antigens: Putative function, regulation and therapeutic potential",
+"container": "Molecular Oncology",
+"short": [
+"Molecular Oncology"
+],
+"volume": "5",
+"issue": "2",
+"page": "164-182",
+"article": "",
+"year": 2011,
+"update": [],
+"relation": []
+},
+"10.1038/ng1990": {
+"author": [
+{
+"family": "Weber",
+"given": "Michael",
+"name": ""
+},
+{
+"family": "Hellmann",
+"given": "Ines",
+"name": ""
+},
+{
+"family": "Stadler",
+"given": "Michael B",
+"name": ""
+},
+{
+"family": "Ramos",
+"given": "Liliana",
+"name": ""
+},
+{
+"family": "Pääbo",
+"given": "Svante",
+"name": ""
+},
+{
+"family": "Rebhan",
+"given": "Michael",
+"name": ""
+},
+{
+"family": "Schübeler",
+"given": "Dirk",
+"name": ""
+}
+],
+"title": "Distribution, silencing potential and evolutionary impact of promoter DNA methylation in the human genome",
+"container": "Nature Genetics",
+"short": [
+"Nat Genet"
+],
+"volume": "39",
+"issue": "4",
+"page": "457-466",
+"article": "",
+"year": 2007,
+"update": [],
+"relation": [
+"has-review"
+]
+},
+"10.3389/fonc.2023.1148861": {
+"author": [
+{
+"family": "Ochoa",
+"given": "Soledad",
+"name": ""
+},
+{
+"family": "Hernández-Lemus",
+"given": "Enrique",
+"name": ""
+}
+],
+"title": "Molecular mechanisms of multi-omic regulation in breast cancer",
+"container": "Frontiers in Oncology",
+"short": [
+"Front. Oncol."
+],
+"volume": "13",
+"issue": "",
+"page": "",
+"article": "1148861",
+"year": 2023,
+"update": [],
+"relation": []
+},
+"10.7554/elife.23203": {
+"author": [
+{
+"family": "Pott",
+"given": "Sebastian",
+"name": ""
+}
+],
+"title": "Simultaneous measurement of chromatin accessibility, DNA methylation, and nucleosome phasing in single cells",
+"container": "eLife",
+"short": [],
+"volume": "6",
+"issue": "",
+"page": "",
+"article": "e23203",
+"year": 2017,
+"update": [],
+"relation": [
+"has-review",
+"has-preprint",
+"has-part"
+]
+},
+"10.1016/0197-2456(86)90046-2": {
+"author": [
+{
+"family": "DerSimonian",
+"given": "Rebecca",
+"name": ""
+},
+{
+"family": "Laird",
+"given": "Nan",
+"name": ""
+}
+],
+"title": "Meta-analysis in clinical trials",
+"container": "Controlled Clinical Trials",
+"short": [
+"Controlled Clinical Trials"
+],
+"volume": "7",
+"issue": "3",
+"page": "177-188",
+"article": "",
+"year": 1986,
+"update": [],
+"relation": []
+},
+"10.1038/s41598-026-74927-0": {
+"author": [
+{
+"family": "Mashayekh",
+"given": "Zeynab",
+"name": ""
+},
+{
+"family": "Vallian",
+"given": "Sadeq",
+"name": ""
+},
+{
+"family": "Sepehri",
+"given": "Mohammad Hossein",
+"name": ""
+}
+],
+"title": "Integrated DNA methylation and gene expression analysis identifies CpG biomarkers in breast cancer",
+"container": "Scientific Reports",
+"short": [
+"Sci Rep"
+],
+"volume": "16",
+"issue": "1",
+"page": "",
+"article": "36544",
+"year": 2026,
+"update": [],
+"relation": []
+},
+"10.1126/science.aav1898": {
+"author": [
+{
+"family": "Corces",
+"given": "M. Ryan",
+"name": ""
+},
+{
+"family": "Granja",
+"given": "Jeffrey M.",
+"name": ""
+},
+{
+"family": "Shams",
+"given": "Shadi",
+"name": ""
+},
+{
+"family": "Louie",
+"given": "Bryan H.",
+"name": ""
+},
+{
+"family": "Seoane",
+"given": "Jose A.",
+"name": ""
+},
+{
+"family": "Zhou",
+"given": "Wanding",
+"name": ""
+},
+{
+"family": "Silva",
+"given": "Tiago C.",
+"name": ""
+},
+{
+"family": "Groeneveld",
+"given": "Clarice",
+"name": ""
+},
+{
+"family": "Wong",
+"given": "Christopher K.",
+"name": ""
+},
+{
+"family": "Cho",
+"given": "Seung Woo",
+"name": ""
+},
+{
+"family": "Satpathy",
+"given": "Ansuman T.",
+"name": ""
+},
+{
+"family": "Mumbach",
+"given": "Maxwell R.",
+"name": ""
+},
+{
+"family": "Hoadley",
+"given": "Katherine A.",
+"name": ""
+},
+{
+"family": "Robertson",
+"given": "A. Gordon",
+"name": ""
+},
+{
+"family": "Sheffield",
+"given": "Nathan C.",
+"name": ""
+},
+{
+"family": "Felau",
+"given": "Ina",
+"name": ""
+},
+{
+"family": "Castro",
+"given": "Mauro A. A.",
+"name": ""
+},
+{
+"family": "Berman",
+"given": "Benjamin P.",
+"name": ""
+},
+{
+"family": "Staudt",
+"given": "Louis M.",
+"name": ""
+},
+{
+"family": "Zenklusen",
+"given": "Jean C.",
+"name": ""
+},
+{
+"family": "Laird",
+"given": "Peter W.",
+"name": ""
+},
+{
+"family": "Curtis",
+"given": "Christina",
+"name": ""
+},
+{
+"family": "",
+"given": "",
+"name": "The Cancer Genome Atlas Analysis Network"
+},
+{
+"family": "Greenleaf",
+"given": "William J.",
+"name": ""
+},
+{
+"family": "Chang",
+"given": "Howard Y.",
+"name": ""
+},
+{
+"family": "Akbani",
+"given": "Rehan",
+"name": ""
+},
+{
+"family": "Benz",
+"given": "Christopher C.",
+"name": ""
+},
+{
+"family": "Boyle",
+"given": "Evan A.",
+"name": ""
+},
+{
+"family": "Broom",
+"given": "Bradley M.",
+"name": ""
+},
+{
+"family": "Cherniack",
+"given": "Andrew D.",
+"name": ""
+},
+{
+"family": "Craft",
+"given": "Brian",
+"name": ""
+},
+{
+"family": "Demchok",
+"given": "John A.",
+"name": ""
+},
+{
+"family": "Doane",
+"given": "Ashley S.",
+"name": ""
+},
+{
+"family": "Elemento",
+"given": "Olivier",
+"name": ""
+},
+{
+"family": "Ferguson",
+"given": "Martin L.",
+"name": ""
+},
+{
+"family": "Goldman",
+"given": "Mary J.",
+"name": ""
+},
+{
+"family": "Hayes",
+"given": "D. Neil",
+"name": ""
+},
+{
+"family": "He",
+"given": "Jing",
+"name": ""
+},
+{
+"family": "Hinoue",
+"given": "Toshinori",
+"name": ""
+},
+{
+"family": "Imielinski",
+"given": "Marcin",
+"name": ""
+},
+{
+"family": "Jones",
+"given": "Steven J. M.",
+"name": ""
+},
+{
+"family": "Kemal",
+"given": "Anab",
+"name": ""
+},
+{
+"family": "Knijnenburg",
+"given": "Theo A.",
+"name": ""
+},
+{
+"family": "Korkut",
+"given": "Anil",
+"name": ""
+},
+{
+"family": "Lin",
+"given": "De-Chen",
+"name": ""
+},
+{
+"family": "Liu",
+"given": "Yuexin",
+"name": ""
+},
+{
+"family": "Mensah",
+"given": "Michael K. A.",
+"name": ""
+},
+{
+"family": "Mills",
+"given": "Gordon B.",
+"name": ""
+},
+{
+"family": "Reuter",
+"given": "Vincent P.",
+"name": ""
+},
+{
+"family": "Schultz",
+"given": "Andre",
+"name": ""
+},
+{
+"family": "Shen",
+"given": "Hui",
+"name": ""
+},
+{
+"family": "Smith",
+"given": "Jason P.",
+"name": ""
+},
+{
+"family": "Tarnuzzer",
+"given": "Roy",
+"name": ""
+},
+{
+"family": "Trefflich",
+"given": "Sheyla",
+"name": ""
+},
+{
+"family": "Wang",
+"given": "Zhining",
+"name": ""
+},
+{
+"family": "Weinstein",
+"given": "John N.",
+"name": ""
+},
+{
+"family": "Westlake",
+"given": "Lindsay C.",
+"name": ""
+},
+{
+"family": "Xu",
+"given": "Jin",
+"name": ""
+},
+{
+"family": "Yang",
+"given": "Liming",
+"name": ""
+},
+{
+"family": "Yau",
+"given": "Christina",
+"name": ""
+},
+{
+"family": "Zhao",
+"given": "Yang",
+"name": ""
+},
+{
+"family": "Zhu",
+"given": "Jingchun",
+"name": ""
+}
+],
+"title": "The chromatin accessibility landscape of primary human cancers",
+"container": "Science",
+"short": [
+"Science"
+],
+"volume": "362",
+"issue": "6413",
+"page": "",
+"article": "eaav1898",
+"year": 2018,
+"update": [],
+"relation": [
+"has-review"
+]
+},
+"10.3390/biology13100799": {
+"author": [
+{
+"family": "Park",
+"given": "Jeong-Woon",
+"name": ""
+},
+{
+"family": "Rhee",
+"given": "Je-Keun",
+"name": ""
+}
+],
+"title": "Integrative Analysis of ATAC-Seq and RNA-Seq through Machine Learning Identifies 10 Signature Genes for Breast Cancer Intrinsic Subtypes",
+"container": "Biology",
+"short": [
+"Biology"
+],
+"volume": "13",
+"issue": "10",
+"page": "799",
+"article": "",
+"year": 2024,
+"update": [],
+"relation": []
+},
+"10.1101/gr.268292.120": {
+"author": [
+{
+"family": "Halaburkova",
+"given": "Andrea",
+"name": ""
+},
+{
+"family": "Cahais",
+"given": "Vincent",
+"name": ""
+},
+{
+"family": "Novoloaca",
+"given": "Alexei",
+"name": ""
+},
+{
+"family": "Araujo",
+"given": "Mariana Gomes da Silva",
+"name": ""
+},
+{
+"family": "Khoueiry",
+"given": "Rita",
+"name": ""
+},
+{
+"family": "Ghantous",
+"given": "Akram",
+"name": ""
+},
+{
+"family": "Herceg",
+"given": "Zdenko",
+"name": ""
+}
+],
+"title": "Pan-cancer multi-omics analysis and orthogonal experimental assessment of epigenetic driver genes",
+"container": "Genome Research",
+"short": [
+"Genome Res."
+],
+"volume": "30",
+"issue": "10",
+"page": "1517-1532",
+"article": "",
+"year": 2020,
+"update": [],
+"relation": []
+},
+"10.1038/s41587-020-0546-8": {
+"author": [
+{
+"family": "Goldman",
+"given": "Mary J.",
+"name": ""
+},
+{
+"family": "Craft",
+"given": "Brian",
+"name": ""
+},
+{
+"family": "Hastie",
+"given": "Mim",
+"name": ""
+},
+{
+"family": "Repečka",
+"given": "Kristupas",
+"name": ""
+},
+{
+"family": "McDade",
+"given": "Fran",
+"name": ""
+},
+{
+"family": "Kamath",
+"given": "Akhil",
+"name": ""
+},
+{
+"family": "Banerjee",
+"given": "Ayan",
+"name": ""
+},
+{
+"family": "Luo",
+"given": "Yunhai",
+"name": ""
+},
+{
+"family": "Rogers",
+"given": "Dave",
+"name": ""
+},
+{
+"family": "Brooks",
+"given": "Angela N.",
+"name": ""
+},
+{
+"family": "Zhu",
+"given": "Jingchun",
+"name": ""
+},
+{
+"family": "Haussler",
+"given": "David",
+"name": ""
+}
+],
+"title": "Visualizing and interpreting cancer genomics data via the Xena platform",
+"container": "Nature Biotechnology",
+"short": [
+"Nat Biotechnol"
+],
+"volume": "38",
+"issue": "6",
+"page": "675-678",
+"article": "",
+"year": 2020,
+"update": [],
+"relation": [
+"has-preprint"
+]
+},
+"10.1038/nbt.2203": {
+"author": [
+{
+"family": "Carter",
+"given": "Scott L",
+"name": ""
+},
+{
+"family": "Cibulskis",
+"given": "Kristian",
+"name": ""
+},
+{
+"family": "Helman",
+"given": "Elena",
+"name": ""
+},
+{
+"family": "McKenna",
+"given": "Aaron",
+"name": ""
+},
+{
+"family": "Shen",
+"given": "Hui",
+"name": ""
+},
+{
+"family": "Zack",
+"given": "Travis",
+"name": ""
+},
+{
+"family": "Laird",
+"given": "Peter W",
+"name": ""
+},
+{
+"family": "Onofrio",
+"given": "Robert C",
+"name": ""
+},
+{
+"family": "Winckler",
+"given": "Wendy",
+"name": ""
+},
+{
+"family": "Weir",
+"given": "Barbara A",
+"name": ""
+},
+{
+"family": "Beroukhim",
+"given": "Rameen",
+"name": ""
+},
+{
+"family": "Pellman",
+"given": "David",
+"name": ""
+},
+{
+"family": "Levine",
+"given": "Douglas A",
+"name": ""
+},
+{
+"family": "Lander",
+"given": "Eric S",
+"name": ""
+},
+{
+"family": "Meyerson",
+"given": "Matthew",
+"name": ""
+},
+{
+"family": "Getz",
+"given": "Gad",
+"name": ""
+}
+],
+"title": "Absolute quantification of somatic DNA alterations in human cancer",
+"container": "Nature Biotechnology",
+"short": [
+"Nat Biotechnol"
+],
+"volume": "30",
+"issue": "5",
+"page": "413-421",
+"article": "",
+"year": 2012,
+"update": [],
+"relation": []
+},
+"10.1038/s41467-025-58158-x": {
+"author": [
+{
+"family": "Aine",
+"given": "Mattias",
+"name": ""
+},
+{
+"family": "Nacer",
+"given": "Deborah F.",
+"name": ""
+},
+{
+"family": "Arbajian",
+"given": "Elsa",
+"name": ""
+},
+{
+"family": "Veerla",
+"given": "Srinivas",
+"name": ""
+},
+{
+"family": "Karlsson",
+"given": "Anna",
+"name": ""
+},
+{
+"family": "Häkkinen",
+"given": "Jari",
+"name": ""
+},
+{
+"family": "Johansson",
+"given": "Henrik J.",
+"name": ""
+},
+{
+"family": "Rosengren",
+"given": "Frida",
+"name": ""
+},
+{
+"family": "Vallon-Christersson",
+"given": "Johan",
+"name": ""
+},
+{
+"family": "Borg",
+"given": "Åke",
+"name": ""
+},
+{
+"family": "Staaf",
+"given": "Johan",
+"name": ""
+}
+],
+"title": "The DNA methylation landscape of primary triple-negative breast cancer",
+"container": "Nature Communications",
+"short": [
+"Nat Commun"
+],
+"volume": "16",
+"issue": "1",
+"page": "",
+"article": "3041",
+"year": 2025,
+"update": [],
+"relation": []
+},
+"10.1109/tsmc.1979.4310076": {
+"author": [
+{
+"family": "Otsu",
+"given": "Nobuyuki",
+"name": ""
+}
+],
+"title": "A Threshold Selection Method from Gray-Level Histograms",
+"container": "IEEE Transactions on Systems, Man, and Cybernetics",
+"short": [
+"IEEE Trans. Syst., Man, Cybern."
+],
+"volume": "9",
+"issue": "1",
+"page": "62-66",
+"article": "",
+"year": 1979,
+"update": [],
+"relation": []
+},
+"10.1158/2159-8290.cd-24-0296": {
+"author": [
+{
+"family": "Esteller",
+"given": "Manel",
+"name": ""
+},
+{
+"family": "Dawson",
+"given": "Mark A.",
+"name": ""
+},
+{
+"family": "Kadoch",
+"given": "Cigall",
+"name": ""
+},
+{
+"family": "Rassool",
+"given": "Feyruz V.",
+"name": ""
+},
+{
+"family": "Jones",
+"given": "Peter A.",
+"name": ""
+},
+{
+"family": "Baylin",
+"given": "Stephen B.",
+"name": ""
+}
+],
+"title": "The Epigenetic Hallmarks of Cancer",
+"container": "Cancer Discovery",
+"short": [],
+"volume": "14",
+"issue": "10",
+"page": "1783-1809",
+"article": "",
+"year": 2024,
+"update": [],
+"relation": []
+},
+"10.1038/s41467-021-26502-6": {
+"author": [
+{
+"family": "Lehmann",
+"given": "Brian D.",
+"name": ""
+},
+{
+"family": "Colaprico",
+"given": "Antonio",
+"name": ""
+},
+{
+"family": "Silva",
+"given": "Tiago C.",
+"name": ""
+},
+{
+"family": "Chen",
+"given": "Jianjiao",
+"name": ""
+},
+{
+"family": "An",
+"given": "Hanbing",
+"name": ""
+},
+{
+"family": "Ban",
+"given": "Yuguang",
+"name": ""
+},
+{
+"family": "Huang",
+"given": "Hanchen",
+"name": ""
+},
+{
+"family": "Wang",
+"given": "Lily",
+"name": ""
+},
+{
+"family": "James",
+"given": "Jamaal L.",
+"name": ""
+},
+{
+"family": "Balko",
+"given": "Justin M.",
+"name": ""
+},
+{
+"family": "Gonzalez-Ericsson",
+"given": "Paula I.",
+"name": ""
+},
+{
+"family": "Sanders",
+"given": "Melinda E.",
+"name": ""
+},
+{
+"family": "Zhang",
+"given": "Bing",
+"name": ""
+},
+{
+"family": "Pietenpol",
+"given": "Jennifer A.",
+"name": ""
+},
+{
+"family": "Chen",
+"given": "X. Steven",
+"name": ""
+}
+],
+"title": "Multi-omics analysis identifies therapeutic vulnerabilities in triple-negative breast cancer subtypes",
+"container": "Nature Communications",
+"short": [
+"Nat Commun"
+],
+"volume": "12",
+"issue": "1",
+"page": "",
+"article": "6276",
+"year": 2021,
+"update": [],
+"relation": []
+},
+"10.1038/nrg2341": {
+"author": [
+{
+"family": "Suzuki",
+"given": "Miho M.",
+"name": ""
+},
+{
+"family": "Bird",
+"given": "Adrian",
+"name": ""
+}
+],
+"title": "DNA methylation landscapes: provocative insights from epigenomics",
+"container": "Nature Reviews Genetics",
+"short": [
+"Nat Rev Genet"
+],
+"volume": "9",
+"issue": "6",
+"page": "465-476",
+"article": "",
+"year": 2008,
+"update": [],
+"relation": []
+},
+"10.1038/s41467-018-03149-4": {
+"author": [
+{
+"family": "Clark",
+"given": "Stephen J.",
+"name": ""
+},
+{
+"family": "Argelaguet",
+"given": "Ricard",
+"name": ""
+},
+{
+"family": "Kapourani",
+"given": "Chantriolnt-Andreas",
+"name": ""
+},
+{
+"family": "Stubbs",
+"given": "Thomas M.",
+"name": ""
+},
+{
+"family": "Lee",
+"given": "Heather J.",
+"name": ""
+},
+{
+"family": "Alda-Catalinas",
+"given": "Celia",
+"name": ""
+},
+{
+"family": "Krueger",
+"given": "Felix",
+"name": ""
+},
+{
+"family": "Sanguinetti",
+"given": "Guido",
+"name": ""
+},
+{
+"family": "Kelsey",
+"given": "Gavin",
+"name": ""
+},
+{
+"family": "Marioni",
+"given": "John C.",
+"name": ""
+},
+{
+"family": "Stegle",
+"given": "Oliver",
+"name": ""
+},
+{
+"family": "Reik",
+"given": "Wolf",
+"name": ""
+}
+],
+"title": "scNMT-seq enables joint profiling of chromatin accessibility DNA methylation and transcription in single cells",
+"container": "Nature Communications",
+"short": [
+"Nat Commun"
+],
+"volume": "9",
+"issue": "1",
+"page": "",
+"article": "781",
+"year": 2018,
+"update": [],
+"relation": [
+"has-preprint"
+]
+},
+"10.1093/nar/gkw967": {
+"author": [
+{
+"family": "Zhou",
+"given": "Wanding",
+"name": ""
+},
+{
+"family": "Laird",
+"given": "Peter W.",
+"name": ""
+},
+{
+"family": "Shen",
+"given": "Hui",
+"name": ""
+}
+],
+"title": "Comprehensive characterization, annotation and innovative use of Infinium DNA methylation BeadChip probes",
+"container": "Nucleic Acids Research",
+"short": [
+"Nucleic Acids Res"
+],
+"volume": "",
+"issue": "",
+"page": "gkw967",
+"article": "",
+"year": 2016,
+"update": [],
+"relation": []
+}
+}
