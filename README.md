@@ -7,7 +7,7 @@ Code, committed analysis plans and results for two linked analyses:
 1. **Breast discovery analysis** (repository root): 73 primary breast tumors; internal analysis plan committed on 16 November 2026.
 2. **Pan-cancer test** (`pancan/`, added in version 2.0.0): nine further cancer types (191 tumors) under a second plan committed on 25 November 2026, before any non-breast data were read. See [`pancan/README.md`](pancan/README.md).
 
-> Abu Owida, H.; Alsarhan, A.; Banat, M.; Al-Fraihat, D.; Algarni, A. Promoter DNA methylation adds little to promoter chromatin accessibility in explaining gene expression differences between tumors: a pre-specified test in nine cancer types. Manuscript in submission to *Epigenetics & Chromatin* (2026).
+> Abu Owida, H.; Alsarhan, A.; Banat, M.; Al-Fraihat, D.; Algarni, A. Promoter DNA methylation adds little to promoter chromatin accessibility in explaining gene expression differences between tumors: a pre-specified test in nine cancer types. Manuscript prepared for submission to *PLOS Genetics* (2026).
 
 **Study type:** secondary, observational, integrative multi-omic analysis of public TCGA data. No new samples were collected.
 

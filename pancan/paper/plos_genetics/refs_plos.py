@@ -4,7 +4,7 @@ titles, journals, volumes and pages from the checked MDPI library."""
 import json, re, sys, os
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.dirname(HERE)); from refs import REFS as M
-CR = json.load(open(os.path.join(HERE, '..', 'data', 'crossref_compact.json'), encoding='utf-8'))
+CR = json.load(open(os.path.join(HERE, 'data', 'crossref_compact.json'), encoding='utf-8'))
 def initials(given):
     parts = re.split(r'[\s\-]+', given.replace('.', ' ').strip())
     return ''.join(p[0].upper() for p in parts if p and p[0].isalpha())
