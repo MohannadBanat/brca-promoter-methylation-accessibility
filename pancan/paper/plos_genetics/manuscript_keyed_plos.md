@@ -33,8 +33,10 @@ This is a secondary, observational analysis of public tumor data; no new samples
 
 The pan-cancer plan stated three hypotheses for tumors of the same cancer type: promoter accessibility explains more cross-tumor expression variance than promoter methylation (H-A); adding methylation to accessibility adds little (H-B); and the two layers are only weakly negatively correlated (H-C).
 
+The study is reported following the STROBE guidelines for observational studies (S1 Checklist).
+
 ### Ethics statement
-This study is a secondary analysis of publicly available, de-identified data from The Cancer Genome Atlas (TCGA). Tissue collection and informed consent were handled by the TCGA tissue source sites under protocols approved by their institutional review boards. The authors had no access to identifying information and collected no new data, so no further institutional review board approval was required for this analysis.
+This study is a secondary analysis of publicly available, de-identified data from The Cancer Genome Atlas (TCGA). TCGA specimens were obtained from patients with appropriate consent from the relevant institutional review board of each tissue source site [@tcga2012lusc]. The form of consent (written or oral) was determined by each site's board, and individual consent records are not available to secondary users of the data. The authors had no access to identifying information and collected no new data, so no further institutional review board approval was required for this analysis.
 
 ### Data
 *Chromatin accessibility:* cancer type-specific ATAC-seq peak sets and log2-normalized insertion counts [@corces2018], obtained from the NCI Genomic Data Commons (GDC) publication page [@gdcatac]; technical replicates were averaged per tumor. ATAC-seq quality statistics (deduplicated reads, TSS enrichment, fraction of reads in peaks and duplicate fraction) came from the same study's Data S1. *DNA methylation:* GDC harmonized [@gdcportal] SeSAMe level-3 beta values from the Illumina HumanMethylation450 (HM450) array, one primary-tumor file per sample, with hg38 positions and CpG-island annotation from the Zhou lab manifests and probes flagged by the general mask of the same resource removed [@zhou2017; @infiniumanno]. *Gene expression:* RSEM (RNA-Seq by Expectation-Maximization) gene-level values (log2(x + 1)) from the UCSC Xena TCGA hub [@goldman2020; @xenahub]. *Tumor purity:* ABSOLUTE estimates from the TCGA PanCancer Atlas [@carter2012; @pancanatlas]. Each downloaded file was checked against its published MD5 checksum, and SHA-256 checksums of all inputs are archived with the code.
@@ -157,6 +159,7 @@ FIGCAP: 2|Forest plots of the pre-specified primary measures D and G.|Both measu
 FIGCAP: 3|Genes for which promoter methylation is informative (exploratory).|(**A**) Number of genes with a methylation-only cross-validated R² above 0.3 in at least k of the ten cohorts, observed and in 1000 draws of random genes (each cohort's number of informative genes drawn from the genes it tested); line, mean; band, 2.5th to 97.5th percentile. (**B**) The 25 genes informative in at least six cohorts; filled, CV-R²(M) > 0.3; open, tested but ≤ 0.3; blank, not tested (not variable in all three layers in that cohort).
 
 
+SI: S1 Checklist|STROBE checklist.|Items of the STROBE statement for observational studies and the section of the manuscript where each is addressed.
 SI: S1 Table|Deviations from the two committed analysis plans and their timing.|Includes the full SHA-256 hashes of both plans and of each logged change.
 SI: S2 Table|Per-gene cross-validated R² in every cohort.|Methylation-only, accessibility-only and combined models for the nine test types and breast.
 SI: S3 Table|Breast discovery cohort: detailed results.|Includes the Basal-versus-luminal comparison, exploratory in this paper.

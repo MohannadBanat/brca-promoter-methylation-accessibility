@@ -12,9 +12,9 @@ def esc(t):
     out = []
     for tok in re.split(r'(\*\*[^*]+\*\*|\*[^*]+\*|\^[^^]+\^)', t):
         if not tok: continue
-        if tok.startswith('**'): out.append('\\textbf{' + esc_plain(tok[2:-2]) + '}')
-        elif tok.startswith('*') and len(tok) > 1: out.append('\\textit{' + esc_plain(tok[1:-1]) + '}')
-        elif tok.startswith('^'): out.append('\\textsuperscript{' + esc_plain(tok[1:-1]) + '}')
+        if re.fullmatch(r'\*\*[^*]+\*\*', tok): out.append('\\textbf{' + esc_plain(tok[2:-2]) + '}')
+        elif re.fullmatch(r'\*[^*]+\*', tok): out.append('\\textit{' + esc_plain(tok[1:-1]) + '}')
+        elif re.fullmatch(r'\^[^^]+\^', tok): out.append('\\textsuperscript{' + esc_plain(tok[1:-1]) + '}')
         else: out.append(esc_plain(tok))
     return ''.join(out).replace('\x00STAR\x00', '*')
 def esc_plain(t):
@@ -39,7 +39,7 @@ def cites(t):
 def refs_in_text(t):
     t = re.sub(r'(?<!S\d )\bTable (\d)\b', lambda m: f'Table\x01REF table{m.group(1)}\x01', t)
     t = re.sub(r'\bFig (\d)', lambda m: f'Fig\x01REF fig{m.group(1)}\x01', t)
-    t = re.sub(r'\bS(\d) Table\b', lambda m: f'\x01NAMEREF S{m.group(1)}_Table\x01', t)
+    t = re.sub(r'\bS(\d) (Table|Checklist)\b', lambda m: f'\x01NAMEREF S{m.group(1)}_{m.group(2)}\x01', t)
     return t
 def tex(t):
     t = esc(refs_in_text(cites(t)))

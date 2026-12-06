@@ -28,6 +28,7 @@ for k, s in M.items():
 REFS['efron1982'] = 'Efron B. The jackknife, the bootstrap and other resampling plans. Philadelphia: Society for Industrial and Applied Mathematics; 1982. doi: 10.1137/1.9781611970319'
 REFS['breast2026zenodo'] = ('Abu Owida H, Alsarhan A, Banat M, Al-Fraihat D, Algarni A. Promoter chromatin accessibility outperforms promoter DNA methylation in explaining gene expression in primary breast tumors: code, analysis plan and results. Version 1.0.1 [software]. Zenodo; 2026. doi: 10.5281/zenodo.24294127')
 REFS['pancan2026zenodo'] = ('Abu Owida H, Alsarhan A, Banat M, Al-Fraihat D, Algarni A. Promoter DNA methylation and promoter chromatin accessibility as explanations of gene expression in primary tumors: breast discovery analysis and pre-specified pan-cancer test in TCGA (code, analysis plans and results). Version 2.0.0 [software]. Zenodo; 2026. doi: 10.5281/zenodo.24627804')
+REFS['tcga2012lusc'] = 'Cancer Genome Atlas Research Network. Comprehensive genomic characterization of squamous cell lung cancers. Nature. 2012;489: 519-525. doi: 10.1038/nature11404'
 C = '[cited 2026 Dec 6]'
 REFS['githubrepo'] = f'Banat M. brca-promoter-methylation-accessibility [software]. GitHub; 2026 {C}. Available from: https://github.com/MohannadBanat/brca-promoter-methylation-accessibility'
 REFS['gdcatac'] = f'National Cancer Institute Genomic Data Commons. ATACseq-AWG: the chromatin accessibility landscape of primary human cancers {C}. Available from: https://gdc.cancer.gov/about-data/publications/ATACseq-AWG'

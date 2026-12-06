@@ -42,7 +42,7 @@ sub1('as explained in Section 3.3.', 'as explained in the Results.')
 sub1('As specified in the plan, CV-R² was', 'As specified in the plan, the cross-validated R² (CV-R²) was')
 sub1('variable in all three layers: methylation SD ≥ 0.05', 'variable in all three layers: methylation standard deviation (SD) ≥ 0.05')
 # ethics statement in Methods (PLOS requirement for research using human data)
-sub1('### Data\n', '### Ethics statement\nThis study is a secondary analysis of publicly available, de-identified data from The Cancer Genome Atlas (TCGA). Tissue collection and informed consent were handled by the TCGA tissue source sites under protocols approved by their institutional review boards. The authors had no access to identifying information and collected no new data, so no further institutional review board approval was required for this analysis.\n\n### Data\n')
+sub1('### Data\n', 'The study is reported following the STROBE guidelines for observational studies (S1 Checklist).\n\n### Ethics statement\nThis study is a secondary analysis of publicly available, de-identified data from The Cancer Genome Atlas (TCGA). TCGA specimens were obtained from patients with appropriate consent from the relevant institutional review board of each tissue source site [@tcga2012lusc]. The form of consent (written or oral) was determined by each site\'s board, and individual consent records are not available to secondary users of the data. The authors had no access to identifying information and collected no new data, so no further institutional review board approval was required for this analysis.\n\n### Data\n')
 # URLs in the text become numbered references
 sub1('are available at https://github.com/MohannadBanat/brca-promoter-methylation-accessibility (archived version {{VERSION}}: https://doi.org/{{DOI}}).',
      'are available in the project repository [@githubrepo] and archived on Zenodo as version {{VERSION}} [@pancan2026zenodo].')
@@ -66,7 +66,8 @@ for n, title, old_head in [
 sub1('## Figure legends', '## Figures')
 # back matter: funding, contributions, competing interests and data availability go in the submission form (PLOS rule)
 back = src[src.index('BACK: Supplementary Materials'):src.index('## References')]
-NEW = """SI: S1 Table|Deviations from the two committed analysis plans and their timing.|Includes the full SHA-256 hashes of both plans and of each logged change.
+NEW = """SI: S1 Checklist|STROBE checklist.|Items of the STROBE statement for observational studies and the section of the manuscript where each is addressed.
+SI: S1 Table|Deviations from the two committed analysis plans and their timing.|Includes the full SHA-256 hashes of both plans and of each logged change.
 SI: S2 Table|Per-gene cross-validated R² in every cohort.|Methylation-only, accessibility-only and combined models for the nine test types and breast.
 SI: S3 Table|Breast discovery cohort: detailed results.|Includes the Basal-versus-luminal comparison, exploratory in this paper.
 SI: S4 Table|Post hoc analyses.|Deviations log entries 3–5: gene selection within the jackknife, probe-number strata, two-state methylation model, ATAC-seq quality, single-predictor null, CV-R² relative to the type mean, pooled coupling, Hartung–Knapp–Sidik–Jonkman and prediction intervals.

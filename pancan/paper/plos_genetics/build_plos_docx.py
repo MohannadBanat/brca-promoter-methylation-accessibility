@@ -29,9 +29,9 @@ def runs(p, text, bold=False, size=None, italic=False):
     for tok in re.split(r'(\*\*[^*]+\*\*|\*[^*]+\*|\^[^^]+\^)', text):
         if not tok: continue
         b, i, sup = bold, italic, False
-        if tok.startswith('**'): tok, b = tok[2:-2], True
-        elif tok.startswith('*') and len(tok) > 1: tok, i = tok[1:-1], True
-        elif tok.startswith('^'): tok, sup = tok[1:-1], True
+        if re.fullmatch(r'\*\*[^*]+\*\*', tok): tok, b = tok[2:-2], True
+        elif re.fullmatch(r'\*[^*]+\*', tok): tok, i = tok[1:-1], True
+        elif re.fullmatch(r'\^[^^]+\^', tok): tok, sup = tok[1:-1], True
         r = p.add_run(tok.replace('\\*', '*')); r.bold = b or None; r.italic = i or None
         if sup: r.font.superscript = True
         if size: r.font.size = Pt(size)
