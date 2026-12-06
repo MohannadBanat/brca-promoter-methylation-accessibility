@@ -1,5 +1,5 @@
 """Supplementary Tables S1-S6 (one workbook) for the pan-cancer manuscript.
-Run: python3 -I build_supplementary.py <pancan results> <pancan plan dir> <breast ijms dir> <out.xlsx>"""
+Run: python3 -I build_supplementary.py <pancan results> <pancan plan dir> <breast dir> <out.xlsx>"""
 import json, re, sys
 import pandas as pd
 from openpyxl import Workbook

@@ -1,5 +1,5 @@
 """Build the manuscript inside the official Cancers (MDPI) Word template (MDPI styles, headers, line numbers, history box).
-Derived from the IJMS builder of version 1.0.1; adds the Simple Summary and reads abbreviations from the source.
+Derived from the breast-stage builder of version 1.0.1; adds the Simple Summary and reads abbreviations from the source.
 Run: python3 -I build_cancers_docx.py <cancers-template.dot> <manuscript_source.md> <figures_dir> <out.docx>"""
 import copy, os, re, shutil, sys, tempfile, zipfile
 from docx import Document

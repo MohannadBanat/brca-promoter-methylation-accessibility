@@ -1,4 +1,4 @@
-"""Main analysis for the IJMS paper, following plan/analysis_plan_2026-11-16.md (SHA-256 b2b7079a...).
+"""Main analysis for the breast study, following plan/analysis_plan_2026-11-16.md (SHA-256 b2b7079a...).
 Run:  python3 -I scripts/04_analysis.py processed results 1000
 """
 import json, os, sys, warnings

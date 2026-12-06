@@ -1,6 +1,6 @@
 """Pan-cancer input preparation (standard library only; runs on the Mac). Selects promoter-proximal data; computes no associations.
 Streams every download and keeps only promoter-proximal rows and cohort columns, so no full raw file is stored.
-Usage: python3 -I P01_prepare_pancan.py <IJMS_paper dir> <cohort_all3_primary.tsv> <gdc_methylation_pancan_manifest.tsv> <out dir>
+Usage: python3 -I P01_prepare_pancan.py <breast project dir> <cohort_all3_primary.tsv> <gdc_methylation_pancan_manifest.tsv> <out dir>
 """
 import bisect, csv, gzip, hashlib, io, json, os, re, subprocess, sys, time, zipfile, zlib
 from collections import defaultdict

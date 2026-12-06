@@ -1,4 +1,4 @@
-"""Figures, sized for the IJMS template text column (13.8 cm = 5.43 in); smallest font 6.5 pt.
+"""Figures, sized for a 13.8 cm (5.43 in) text column; smallest font 6.5 pt.
 Reads results/ from 04_analysis.py and 05_jackknife_h2.py; writes 600 dpi PNG and TIFF.
 Run: python3 -I scripts/06_figures.py results figures"""
 import json, sys, os
