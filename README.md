@@ -7,7 +7,7 @@ Code, committed analysis plans and results for two linked analyses:
 1. **Breast discovery analysis** (repository root): 73 primary breast tumors; internal analysis plan committed on 16 November 2026.
 2. **Pan-cancer test** (`pancan/`, added in version 2.0.0): nine further cancer types (191 tumors) under a second plan committed on 25 November 2026, before any non-breast data were read. See [`pancan/README.md`](pancan/README.md).
 
-> Abu Owida, H.; Alsarhan, A.; Banat, M.; Al-Fraihat, D.; Algarni, A. Promoter DNA methylation adds little to promoter chromatin accessibility in explaining gene expression differences between tumors: a pre-specified test in nine cancer types. Manuscript prepared for submission to *PLOS Genetics* (2026).
+> Abu Owida, H.; Alsarhan, A.; Banat, M.; Al-Fraihat, D.; Algarni, A. Promoter DNA methylation adds little to promoter chromatin accessibility in explaining gene expression differences between tumors: a pre-specified test in nine cancer types. Manuscript submitted for publication (2026).
 
 **Study type:** secondary, observational, integrative multi-omic analysis of public TCGA data. No new samples were collected.
 
@@ -15,6 +15,7 @@ Code, committed analysis plans and results for two linked analyses:
 
 | Version | Content | DOI |
 |---|---|---|
+| 2.1.0 | Manuscript build consolidated into one folder (`pancan/paper/`); analysis code, plans, data manifests and results unchanged | see the concept DOI above |
 | 2.0.0 | Adds the pan-cancer test (`pancan/`); fixes the RNA-seq download address in `scripts/00_download_data.sh` (the Xena S3 address now returns HTTP 403; the replacement serves byte-identical files) | https://doi.org/10.5281/zenodo.24627804 |
 | 1.0.1 | Breast analysis; American English spelling, figure sizes | https://doi.org/10.5281/zenodo.24294127 |
 | 1.0.0 | Breast analysis, first release | https://doi.org/10.5281/zenodo.24293231 |

@@ -1,4 +1,4 @@
-"""Figures for the pan-cancer manuscript (Figure 1 uses posthoc_review_corrections.json from P08), sized for the MDPI text column (13.8 cm = 5.43 in). 600 dpi PNG + TIFF.
+"""Figures for the pan-cancer manuscript (Figure 1 uses posthoc_review_corrections.json from P08), sized for a 13.8 cm (5.43 in) text column. 600 dpi PNG + TIFF.
 Run: python3 -I P06_figures.py <results dir> <figure dir>"""
 import json, os, sys
 import numpy as np, pandas as pd

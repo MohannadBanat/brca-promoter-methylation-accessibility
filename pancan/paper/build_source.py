@@ -1,10 +1,12 @@
-"""Fill tables and references in the keyed manuscript, then check every quoted number against the result files.
-Run: python3 -I build_source.py <pancan results dir> <ref dir> <keyed md> <out md> <version> <doi>"""
+"""Fill tables and references in the keyed manuscript, then check every quoted number, including every number in the
+structured abstract, against the result files. Prints "CHECKS: ALL PASSED" when every check holds.
+Run: python3 -I build_source.py <pancan results dir> <ref dir> manuscript_keyed.md <out md> <version> <doi> [author e-mail]"""
 import json, re, sys
 import numpy as np, pandas as pd
 from scipy import stats
 sys.path.insert(0, __file__.rsplit('/', 1)[0]); from refs import REFS
 R, REF, SRC, OUT, VER, DOI = sys.argv[1:7]
+BANAT = sys.argv[7] if len(sys.argv) > 7 else '[e-mail to be added]'
 p = json.load(open(f'{R}/pancan_results.json')); b = json.load(open(f'{R}/breast_rerun.json'))['masked_M_general']
 s5 = json.load(open(f'{R}/S5_meta_with_breast.json')); ph = json.load(open(f'{R}/posthoc_robustness.json'))
 nl = json.load(open(f'{R}/posthoc_single_predictor_null.json'))['per_type']
@@ -56,7 +58,7 @@ t3 = ['| ' + ' | '.join(r) + ' |' for r in rows3]
 
 src = open(SRC, encoding='utf-8').read()
 src = src.replace('{{TABLE1}}', '\n'.join(t1)).replace('{{TABLE2}}', '\n'.join(t2)).replace('{{TABLE3}}', '\n'.join(t3r)).replace('{{TABLE4}}', '\n'.join(t3))
-src = src.replace('{{VERSION}}', VER).replace('{{DOI}}', DOI)
+src = src.replace('{{VERSION}}', VER).replace('{{DOI}}', DOI).replace('{{BANAT_EMAIL}}', BANAT)
 # citations: number by first appearance (body before the reference list)
 body = src.split('## References')[0]; order = []
 for grp in re.findall(r'\[(@[^\]]+)\]', body):
@@ -70,8 +72,8 @@ def rep(m):
     while i < len(nums):
         j = i
         while j + 1 < len(nums) and nums[j + 1] == nums[j] + 1: j += 1
-        out.append(f'{nums[i]}–{nums[j]}' if j - i >= 2 else (f'{nums[i]},{nums[j]}' if j == i + 1 else f'{nums[i]}')); i = j + 1
-    return '[' + ','.join(out) + ']'
+        out.append(f'{nums[i]}–{nums[j]}' if j - i >= 2 else (f'{nums[i]}, {nums[j]}' if j == i + 1 else f'{nums[i]}')); i = j + 1
+    return '[' + ', '.join(out) + ']'
 src = re.sub(r'\[(@[^\]]+)\]', rep, src)
 src = src.replace('{{REFERENCES}}', '\n'.join(f'{i + 1}. {REFS[k]}' for i, k in enumerate(order)))
 open(OUT, 'w', encoding='utf-8').write(src)
@@ -154,7 +156,19 @@ named = 17 + 4 + 2 + 4; assert named < 59 / 2, named; assert int(rec.set_index('
 assert sum(pt[T]['n_tumours'] for T in T9) == 191 and sum(pt[T]['genes']['variable'] for T in T9) == 22490 and s2['n_tumours'] == 266
 assert 191 + 73 + (266 - 191) == 339; has('339 tumors were analyzed', 'total'); has('the 75 tumors of eight smaller types', 'n75')
 vr = [pt[T]['genes']['variable'] for T in T9]; has(f"between {min(vr)} and {max(vr)} genes", 'gene range')
-ss = src.split('## Simple Summary')[1].split('##')[0].split(); ab = src.split('## Abstract')[1].split('**Keywords')[0]
-print('simple summary words', len(ss), '| abstract words', len(re.sub(r'\*\*[^*]+\*\*', '', ab).split()))
+ab = src.split('## Abstract')[1].split('KEYWORDS:')[0]
+nab = len(re.sub(r'\*\*(Background|Methods|Results|Conclusions):\*\*', '', ab).split())
+print('abstract words', nab, '(kept <= 250)')
+assert nab <= 250 and not re.search(r'\[\d', ab), 'abstract length or citation'
+for h in ('**Background:**', '**Methods:**', '**Results:**', '**Conclusions:**'): assert h in ab, h
+def hasab(s_, why):
+    if s_ not in ab: fails.append(f'ABSTRACT MISSING "{s_}"  ({why})')
+G1 = p['R3_pooled_G']; D1 = p['R1_pooled_D']
+hasab(f"{num(e(G1))}; 95% CI {num(lo(G1))} to {num(hi(G1))}", 'R3'); hasab(f"{num(e(D1))}; {num(lo(D1))} to {num(hi(D1))}", 'R1')
+hasab(rng_(s2['G_median_MA_minus_A']), 'S2 G'); hasab(f"−{round(-100 * min(Mr.values()))}% to {round(100 * max(Mr.values()))}%", 'M range')
+hasab(f"{pc(e(s2['median_cvR2_M']))}% pooled", 'M pooled'); hasab(f"{pc(e(s2['median_cvR2_A']))}% for accessibility", 'A pooled')
+hasab(f"ρ {num(e(sp), 2)})", 'rho'); hasab('seven of nine types', 'R2'); hasab(f"{rv['observed']} genes", 'recurrent')
+hasab('nine test types (191 tumors)', 'n'); hasab('266 tumors', 'n S2'); hasab('73 primary breast tumors', 'n breast')
+kw = re.search(r'KEYWORDS: (.*)', src).group(1).split('; '); assert 4 <= len(kw) <= 4, kw
 print('references', len(order), 'unused library keys', unused)
 print('CHECKS:', 'ALL PASSED' if not fails else '\n'.join(fails))
