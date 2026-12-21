@@ -5,7 +5,7 @@ RUNNINGTITLE: Promoter methylation versus accessibility in tumor gene expression
 AUTHORS: Hamza Abu Owida ^1,\*^, Ayoub Alsarhan ^2^, Mohannad Banat ^1^, Dimah Al-Fraihat ^3^ and Abdulmohsen Algarni ^4,\*^
 
 AFFIL: 1|Department of Medical Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman 19328, Jordan
-AFFIL: 2|Department of Information Technology, Faculty of Prince Al-Hussein Bin Abdallah II for Information Technology, The Hashemite University, Zarqa 13133, Jordan
+AFFIL: 2|Department of Information Technology, Faculty of Prince Al-Hussein bin Abdullah II of Information Technology, The Hashemite University, Zarqa 13110, Jordan
 AFFIL: 3|Department of Software Engineering, Faculty of Information Technology, Isra University, Amman 11622, Jordan
 AFFIL: 4|Department of Computer Science, King Khalid University, Abha 61421, Saudi Arabia
 EMAILS: Hamza Abu Owida, h.abuowida@ammanu.edu.jo; Ayoub Alsarhan, ayoubm@hu.edu.jo; Mohannad Banat, {{BANAT_EMAIL}}; Dimah Al-Fraihat, d.fraihat@iu.edu.jo; Abdulmohsen Algarni, a.algarni@kku.edu.sa
