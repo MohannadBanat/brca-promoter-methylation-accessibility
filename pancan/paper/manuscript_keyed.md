@@ -2,14 +2,14 @@
 
 RUNNINGTITLE: Promoter methylation versus accessibility in tumor gene expression
 
-AUTHORS: Hamza Abu Owida ^1,\*^, Ayoub Alsarhan ^2^, Mohannad Banat ^1^, Dimah Al-Fraihat ^3^ and Abdulmohsen Algarni ^4,\*^
+AUTHORS: Hamza Abu Owida ^1,\*^, Ayoub Alsarhan ^2^, Mohannad Banat ^1,\*^, Dimah Al-Fraihat ^3^ and Abdulmohsen Algarni ^4,\*^
 
 AFFIL: 1|Department of Medical Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman 19328, Jordan
 AFFIL: 2|Department of Information Technology, Faculty of Prince Al-Hussein bin Abdullah II of Information Technology, The Hashemite University, Zarqa 13110, Jordan
 AFFIL: 3|Department of Software Engineering, Faculty of Information Technology, Isra University, Amman 11622, Jordan
 AFFIL: 4|Department of Computer Science, King Khalid University, Abha 61421, Saudi Arabia
 EMAILS: Hamza Abu Owida, h.abuowida@ammanu.edu.jo; Ayoub Alsarhan, ayoubm@hu.edu.jo; Mohannad Banat, {{BANAT_EMAIL}}; Dimah Al-Fraihat, d.fraihat@iu.edu.jo; Abdulmohsen Algarni, a.algarni@kku.edu.sa
-CORR: Hamza Abu Owida, Department of Medical Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman 19328, Jordan. Email: h.abuowida@ammanu.edu.jo|Abdulmohsen Algarni, Department of Computer Science, King Khalid University, Abha 61421, Saudi Arabia. Email: a.algarni@kku.edu.sa
+CORR: Hamza Abu Owida, Department of Medical Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman 19328, Jordan. Email: h.abuowida@ammanu.edu.jo|Mohannad Banat, Department of Medical Engineering, Faculty of Engineering, Al-Ahliyya Amman University, Amman 19328, Jordan. Email: {{BANAT_EMAIL}}|Abdulmohsen Algarni, Department of Computer Science, King Khalid University, Abha 61421, Saudi Arabia. Email: a.algarni@kku.edu.sa
 
 STMT: Author contributions|Hamza Abu Owida: Conceptualization, Supervision, Writing – review and editing. Ayoub Alsarhan: Writing – review and editing. Mohannad Banat: Conceptualization, Methodology, Software, Formal analysis, Data curation, Visualization, Writing – original draft, Writing – review and editing. Dimah Al-Fraihat: Writing – review and editing. Abdulmohsen Algarni: Funding acquisition, Writing – review and editing.
 STMT: Acknowledgments|The authors thank The Cancer Genome Atlas Research Network and the TCGA ATAC-seq Analysis Working Group for making the data openly available. During the preparation of this study, the authors used Claude (Anthropic; models Claude Fable 5.2 and Claude Opus 5.5, accessed through claude.ai, November–December 2026) to help design the analysis plans, write and run the analysis code, search the literature, prepare the figures and draft the manuscript, as described in Materials and methods. The authors reviewed and edited the output and take full responsibility for the content of this publication. This research was financially supported by the Deanship of Scientific Research and Graduate Studies at King Khalid University under research grant number R.G.P.2/191/47.
