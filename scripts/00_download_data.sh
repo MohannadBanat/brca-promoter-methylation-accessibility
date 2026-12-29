@@ -27,6 +27,8 @@ get BRCA_clinicalMatrix.tsv       "$XENA/TCGA.BRCA.sampleMap/BRCA_clinicalMatrix
 get BRCA_HumanMethylation450.gz   "$XENA/TCGA.BRCA.sampleMap/HumanMethylation450.gz"
 # Probe and gene annotation
 get HM450.hg38.manifest.gencode.v36.tsv.gz https://github.com/zhou-lab/InfiniumAnnotationV1/raw/main/Anno/HM450/HM450.hg38.manifest.gencode.v36.tsv.gz
+# Probe mask used by the nine-cancer analysis (pancan/plan/pancan_deviations_log.md, entry 1)
+get HM450.hg38.mask.tsv.gz https://github.com/zhou-lab/InfiniumAnnotationV1/raw/main/Anno/HM450/HM450.hg38.mask.tsv.gz
 get HM27.hg38.manifest.gencode.v36.tsv.gz  https://github.com/zhou-lab/InfiniumAnnotationV1/raw/main/Anno/HM27/HM27.hg38.manifest.gencode.v36.tsv.gz
 get gencode.v36.basic.annotation.gtf.gz    https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_36/gencode.v36.basic.annotation.gtf.gz
 # GDC harmonised SeSAMe methylation betas, one primary-tumour file per case (manifest in data/)
