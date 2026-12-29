@@ -5,3 +5,5 @@ data/*
 processed/
 __pycache__/
 .DS_Store
+processed_pancan/
+reproduced/

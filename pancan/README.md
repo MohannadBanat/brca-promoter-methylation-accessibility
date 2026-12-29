@@ -32,6 +32,7 @@ Note on the CV-R² scale: as specified in the plan, CV-R² = 1 − PRESS/SST wit
 | Script | Where it ran | What it does |
 |---|---|---|
 | `P00_feasibility_counts.py` | local | sample counts only (feasibility gate) |
+| `P00b_select_cohort.py` | any | selects the tumors with all three assays from the feasibility table |
 | `P01_prepare_pancan.py` | local, needs network | streams RNA-seq (Xena), ATAC-seq (GDC) and methylation (GDC, MD5-checked) and keeps promoter-proximal rows only |
 | `P02_pancan_analysis.py` | any | the committed plan: per-type models, R1–R3, S1–S7, negative controls |
 | `P03_breast_rerun.py` | any | breast through the pan-cancer code (S5), with and without the explicit probe mask |
@@ -40,6 +41,8 @@ Note on the CV-R² scale: as specified in the plan, CV-R² = 1 − PRESS/SST wit
 | `P07_single_predictor_null.py` | any | post hoc (deviation 4): single-predictor mismatched-promoter null |
 | `P08_review_corrections.py` | any | post hoc (deviation 5): CV-R² relative to the type mean, pre-specified random-effects pooling of S1, HKSJ and prediction intervals, accessibility comparator for recurrence |
 | `P06_figures.py` | any | Figures 1–3 of the manuscript |
+
+`./run_all.sh prepare`, `./run_all.sh breast` and `./run_all.sh pancan`, run from the repository root, do all of this in order. The individual commands are:
 
 ```bash
 python3 -I pancan/scripts/P02_pancan_analysis.py <processed> <ref> <breast processed> pancan/results
@@ -51,7 +54,7 @@ python3 -I pancan/scripts/P08_review_corrections.py <processed> <ref> pancan/res
 python3 -I pancan/scripts/P06_figures.py pancan/results pancan/figures <breast per-gene csv>
 ```
 
-`<ref>` holds `genes_tss_gencode_v36.tsv`, `HM450.hg38.mask.tsv.gz` (Zhou lab), `probe_annotation_shared.tsv`, `DataS1_samples.xlsx` (Corces et al.), `ABSOLUTE_pancan_purity.txt` and `cohort_all3_primary.tsv` (from P00). Random seeds are fixed. Re-running P02 from the processed inputs on 26 November 2026 reproduced `results/pancan_results.json` and all 21 `per_gene_*.csv` files byte for byte.
+`<ref>` holds `genes_tss_gencode_v36.tsv`, `HM450.hg38.mask.tsv.gz` (Zhou lab; fetched by `scripts/00_download_data.sh`), `probe_annotation_shared.tsv`, `DataS1_samples.xlsx` (Corces et al.), `ABSOLUTE_pancan_purity.txt` and `cohort_all3_primary.tsv` (from P00b). Random seeds are fixed. Re-running P02 from the processed inputs on 26 November 2026 reproduced `results/pancan_results.json` and all 21 `per_gene_*.csv` files byte for byte.
 
 ## Manuscript build
 

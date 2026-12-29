@@ -49,6 +49,13 @@ Requires Python ≥ 3.11 and about 2 GB of disk space.
 
 ```bash
 pip install -r requirements.txt
+./run_all.sh all                                    # every step below plus the nine-cancer analysis, then a comparison
+```
+
+The steps can also be run one at a time. `run_all.sh` writes to `reproduced/` and leaves the committed results alone; the
+commands below write to `results/`.
+
+```bash
 bash scripts/00_download_data.sh                    # all public inputs into data/ (~1.6 GB)
 python3 -I scripts/00_feasibility_counts.py         # feasibility gate: sample counts only
 python3 -I scripts/01_prepare_inputs.py             # promoter-proximal subsets into processed/
@@ -61,7 +68,7 @@ python3 -I scripts/05b_h3_both_measures.py results  # Table 3 proportions (devia
 python3 -I scripts/06_figures.py results figures    # Figures 1–3
 ```
 
-Random seeds are fixed (20261116). Starting from the processed inputs, a clean rerun reproduces every file in `results/` exactly. Checksums of all downloaded inputs are in `data/SHA256SUMS_*.txt`.
+Random seeds are fixed (20261116). Starting from the processed inputs, a clean rerun reproduces every file in `results/` exactly. [`REPRODUCTION.md`](REPRODUCTION.md) records the latest re-run: what was reproduced, and what was not checked. Checksums of all downloaded inputs are in `data/SHA256SUMS_*.txt`.
 
 Tested with Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, SciPy 1.18.1, statsmodels 0.15.0, Matplotlib 3.11.2 and openpyxl 3.1.5.
 
@@ -91,6 +98,7 @@ The full results are in `results/results.json` and `results/H2_jackknife.json`.
 ## Repository layout
 
 ```
+run_all.sh runs everything in order (stages: download, prepare, breast, pancan, check)
 pancan/    pan-cancer test: plan, deviations log, scripts, results, figures, manuscript build (see pancan/README.md)
 scripts/   breast analysis code, in run order
 plan/      analysis plan, deviations log and their hashes
